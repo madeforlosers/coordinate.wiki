@@ -1,3 +1,3 @@
 Welcome to the coordinate wiki!
 
-lalala look at the sidebar lol
+look at sidebar. start at 1 and go down from there
