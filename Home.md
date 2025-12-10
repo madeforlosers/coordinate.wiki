@@ -1,3 +1,16 @@
 Welcome to the coordinate wiki!
 
-look at sidebar. start at 1 and go down from there
+table of contents:
+
+- [Home](https://github.com/madeforlosers/coordinate/wiki)
+- [1. How this language works](https://github.com/madeforlosers/coordinate/wiki/1.-How-this-language-works)
+- [2. Understanding Syntax](https://github.com/madeforlosers/coordinate/wiki/2.-Understanding-Syntax)
+- [3. Manipulating the list](https://github.com/madeforlosers/coordinate/wiki/3.-Manipulating-the-list)
+- [4. Math](https://github.com/madeforlosers/coordinate/wiki/4.-Math)
+- [5. Flow control & Output](https://github.com/madeforlosers/coordinate/wiki/5.-Flow-control-&-Output)
+- [6. Lists](https://github.com/madeforlosers/coordinate/wiki/6.-Lists)
+- [7. Strings](https://github.com/madeforlosers/coordinate/wiki/7.-Strings)
+- [8. Summations](https://github.com/madeforlosers/coordinate/wiki/8.-Summations)
+- [9. Images](https://github.com/madeforlosers/coordinate/wiki/9.-Images)
+- [10. Tips and tricks](https://github.com/madeforlosers/coordinate/wiki/a10.-Tips-and-tricks)
+- [a999. Command reference](https://github.com/madeforlosers/coordinate/wiki/a999.-Command-reference)
