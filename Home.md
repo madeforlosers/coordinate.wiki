@@ -4,6 +4,7 @@ table of contents:
 
 - [Home](https://github.com/madeforlosers/coordinate/wiki)
 - [1. How this language works](https://github.com/madeforlosers/coordinate/wiki/1.-How-this-language-works)
+    - [Lang explanation.](https://github.com/madeforlosers/coordinate/wiki/1.-How-this-language-works#lang-explanation)
 - [2. Understanding Syntax](https://github.com/madeforlosers/coordinate/wiki/2.-Understanding-Syntax)
 - [3. Manipulating the list](https://github.com/madeforlosers/coordinate/wiki/3.-Manipulating-the-list)
 - [4. Math](https://github.com/madeforlosers/coordinate/wiki/4.-Math)
